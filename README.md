@@ -37,5 +37,4 @@ This project was added to the GitHub repository: https://github.com/wrbryan/spec
 ## Notes
 
 - `lab.duckdb` is intentionally excluded from version control because it is a generated database file.
-- The Perplexity guide used for this project is available at:
-  https://www.perplexity.ai/search/18801c49-d186-474e-bf19-f8fbf9634f6b
+
